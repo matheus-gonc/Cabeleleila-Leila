@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Detalhes - Cabeleleila Leila</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="caixa">
+        <h1>Detalhes do agendamento</h1>
+
+        <p>Data: {{ agendamento[2] }}</p>
+        <p>Horário: {{ agendamento[3] }}</p>
+        <p>Status: {{ agendamento[4] }}</p>
+
+        <table>
+            <tr>
+                <th>Serviço</th>
+                <th>Preço</th>
+            </tr>
+            {% for servico in servicos %}
+            <tr>
+                <td>{{ servico[0] }}</td>
+                <td>R$ {{ servico[1] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <p>Total: R$ {{ total }}</p>
+
+        <p><a href="/historico">Voltar</a></p>
+    </div>
+</body>
+</html>
