@@ -92,3 +92,12 @@ def criar_agendamento(cliente_id, data, horario, servicos):
         cursor.execute("INSERT INTO agendamento_servicos (agendamento_id, servico_id) VALUES (?, ?)", (agendamento_id, servico_id))
     conexao.commit()
     conexao.close()
+
+
+def listar_agendamentos(cliente_id, inicio, fim):
+    conexao = sqlite3.connect("salao.db")
+    cursor = conexao.cursor()
+    cursor.execute("SELECT * FROM agendamentos WHERE cliente_id = ? AND data BETWEEN ? AND ?", (cliente_id, inicio, fim))
+    agendamentos = cursor.fetchall()
+    conexao.close()
+    return agendamentos
