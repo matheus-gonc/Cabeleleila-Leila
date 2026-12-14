@@ -101,3 +101,12 @@ def listar_agendamentos(cliente_id, inicio, fim):
     agendamentos = cursor.fetchall()
     conexao.close()
     return agendamentos
+
+
+def buscar_servicos_do_agendamento(agendamento_id):
+    conexao = sqlite3.connect("salao.db")
+    cursor = conexao.cursor()
+    cursor.execute("SELECT servicos.nome, servicos.preco FROM agendamento_servicos JOIN servicos ON agendamento_servicos.servico_id = servicos.id WHERE agendamento_servicos.agendamento_id = ?", (agendamento_id,))
+    servicos = cursor.fetchall()
+    conexao.close()
+    return servicos
