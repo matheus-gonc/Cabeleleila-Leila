@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Agendar - Cabeleleila Leila</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="caixa">
+        <h1>Novo agendamento</h1>
+
+        <form method="POST" action="/agendar">
+            <label>Data</label>
+            <input type="date" name="data" required>
+
+            <label>Horário</label>
+            <input type="time" name="horario" required>
+
+            <p>Serviços:</p>
+            {% for servico in servicos %}
+                <input type="checkbox" name="servicos" value="{{ servico[0] }}"> {{ servico[1] }} - R$ {{ servico[2] }}<br>
+            {% endfor %}
+
+            <button type="submit">Agendar</button>
+        </form>
+
+        <p><a href="/">Voltar</a></p>
+    </div>
+</body>
+</html>

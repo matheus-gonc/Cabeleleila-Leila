@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro - Cabeleleila Leila</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="caixa">
+        <h1>Criar conta</h1>
+
+        {% if erro %}
+            <p class="erro">{{ erro }}</p>
+        {% endif %}
+
+        <form method="POST" action="/cadastro">
+            <label>Nome</label>
+            <input type="text" name="nome" required>
+
+            <label>Telefone</label>
+            <input type="text" name="telefone" required>
+
+            <label>Senha</label>
+            <input type="password" name="senha" required>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+
+        <p>Já tem conta? <a href="/login">Entrar</a></p>
+    </div>
+</body>
+</html>

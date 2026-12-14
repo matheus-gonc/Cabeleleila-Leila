@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Início - Cabeleleila Leila</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="caixa">
+        <h1>Olá, {{ nome }}!</h1>
+
+        <h2>Nossos serviços</h2>
+        <table>
+            <tr>
+                <th>Serviço</th>
+                <th>Preço</th>
+                <th>Duração</th>
+            </tr>
+            {% for servico in servicos %}
+            <tr>
+                <td>{{ servico[1] }}</td>
+                <td>R$ {{ servico[2] }}</td>
+                <td>{{ servico[3] }} min</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <p><a href="/agendar">Novo agendamento</a></p>
+        <p><a href="/logout">Sair</a></p>
+    </div>
+</body>
+</html>
