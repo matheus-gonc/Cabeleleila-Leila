@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request, redirect, session
-from database import criar_banco, cadastrar_cliente, buscar_cliente, listar_servicos, criar_agendamento
+from database import criar_banco, cadastrar_cliente, buscar_cliente, listar_servicos, criar_agendamento, listar_agendamentos
 
 app = Flask(__name__)
 app.secret_key = "cabeleleila"
@@ -54,6 +54,16 @@ def agendar():
         criar_agendamento(session["id"], data, horario, servicos)
         return redirect("/")
     return render_template("agendar.html", servicos=listar_servicos())
+
+
+@app.route("/historico")
+def historico():
+    inicio = request.args.get("inicio")
+    fim = request.args.get("fim")
+    agendamentos = []
+    if inicio and fim:
+        agendamentos = listar_agendamentos(session["id"], inicio, fim)
+    return render_template("historico.html", agendamentos=agendamentos)
 
 
 if __name__ == "__main__":
