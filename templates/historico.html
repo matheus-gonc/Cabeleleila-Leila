@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Histórico - Cabeleleila Leila</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="caixa">
+        <h1>Meus agendamentos</h1>
+
+        <form method="GET" action="/historico">
+            <label>De</label>
+            <input type="date" name="inicio" required>
+
+            <label>Até</label>
+            <input type="date" name="fim" required>
+
+            <button type="submit">Filtrar</button>
+        </form>
+
+        <table>
+            <tr>
+                <th>Data</th>
+                <th>Horário</th>
+                <th>Status</th>
+            </tr>
+            {% for agendamento in agendamentos %}
+            <tr>
+                <td>{{ agendamento[2] }}</td>
+                <td>{{ agendamento[3] }}</td>
+                <td>{{ agendamento[4] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <p><a href="/">Voltar</a></p>
+    </div>
+</body>
+</html>
