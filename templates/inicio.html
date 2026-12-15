@@ -11,7 +11,7 @@
     </header>
 
     <main>
-        <div class="caixa">
+        <div class="caixa-info">
             <h1>Olá, {{ nome }}!</h1>
 
             <h2>Nossos serviços</h2>
@@ -31,10 +31,11 @@
                     {% endfor %}
                 </table>
             </div>
-
-            <p><a href="/agendar">Novo agendamento</a></p>
-            <p><a href="/historico">Meus agendamentos</a></p>
-            <p><a href="/logout">Sair</a></p>
+            
+            <br>
+            <p><a class="botao" href="/agendar">Novo agendamento</a></p>
+            <p><a class="botao" href="/historico">Meus agendamentos</a></p>
+            <p><a class="botao botao-sair" href="/logout">Sair</a></p>
         </div>
     </main>
 
