@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request, redirect, session
-from database import criar_banco, cadastrar_cliente, buscar_cliente, listar_servicos, criar_agendamento, listar_agendamentos, buscar_agendamento, buscar_servicos_do_agendamento
+from database import criar_banco, cadastrar_cliente, buscar_cliente, listar_servicos, criar_agendamento, listar_agendamentos, buscar_agendamento, buscar_servicos_do_agendamento, alterar_agendamento
 
 app = Flask(__name__)
 app.secret_key = "cabeleleila"
@@ -74,6 +74,14 @@ def detalhes(id):
     for servico in servicos:
         total = total + servico[1]
     return render_template("detalhes.html", agendamento=agendamento, servicos=servicos, total=total)
+
+
+@app.route("/alterar/<int:id>", methods=["GET", "POST"])
+def alterar(id):
+    if request.method == "POST":
+        alterar_agendamento(id, request.form["data"], request.form["horario"])
+        return redirect("/detalhes/" + str(id))
+    return render_template("alterar.html")
 
 
 if __name__ == "__main__":
