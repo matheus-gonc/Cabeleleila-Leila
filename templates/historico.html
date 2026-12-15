@@ -24,12 +24,14 @@
                 <th>Data</th>
                 <th>Horário</th>
                 <th>Status</th>
+                <th></th>
             </tr>
             {% for agendamento in agendamentos %}
             <tr>
                 <td>{{ agendamento[2] }}</td>
                 <td>{{ agendamento[3] }}</td>
                 <td>{{ agendamento[4] }}</td>
+                <td><a href="/detalhes/{{ agendamento[0] }}">Ver detalhes</a></td>
             </tr>
             {% endfor %}
         </table>
