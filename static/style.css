@@ -1,0 +1,55 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: rgb(248, 231, 251);
+}
+
+h1 {
+    text-align: center; 
+}
+
+.caixa {
+    width: 400px;
+    margin: 0 auto;
+    background-color: rgb(250, 219, 255);
+    border-radius: 8%;
+}
+.formulario{
+    background-color: rgb(250, 219, 255);
+    text-align: center;
+    padding: 20px;
+}
+
+input {
+    width: 80%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 30px;
+    background-color: rgb(90, 60, 180);
+    color: white;
+    
+    border-radius: 5px;
+}
+
+
+.caixa p {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+footer {
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(250, 219, 255);
+}
