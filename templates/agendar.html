@@ -6,25 +6,37 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <div class="caixa">
-        <h1>Novo agendamento</h1>
+    <header>
+        <h1>Cabeleleila Leila</h1>
+    </header>
 
-        <form method="POST" action="/agendar">
-            <label>Data</label>
-            <input type="date" name="data" required>
+    <main>
+        <div class="caixa">
+            <h1>Novo agendamento</h1>
 
-            <label>Horário</label>
-            <input type="time" name="horario" required>
+            <div class="formulario">
+                <form method="POST" action="/agendar">
+                    <label>Data</label>
+                    <input type="date" name="data" required>
 
-            <p>Serviços:</p>
-            {% for servico in servicos %}
-                <input type="checkbox" name="servicos" value="{{ servico[0] }}"> {{ servico[1] }} - R$ {{ servico[2] }}<br>
-            {% endfor %}
+                    <label>Horário</label>
+                    <input type="time" name="horario" required>
 
-            <button type="submit">Agendar</button>
-        </form>
+                    <p>Serviços:</p>
+                    {% for servico in servicos %}
+                        <input type="checkbox" name="servicos" value="{{ servico[0] }}"> {{ servico[1] }} - R$ {{ servico[2] }}<br>
+                    {% endfor %}
 
-        <p><a href="/">Voltar</a></p>
-    </div>
+                    <button type="submit">Agendar</button>
+                </form>
+            </div>
+
+            <p><a href="/">Voltar</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Matheus Gonçalves de Souza - DSIN - Cabeleleila Leila</p>
+    </footer>
 </body>
 </html>

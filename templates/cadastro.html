@@ -6,27 +6,39 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <div class="caixa">
-        <h1>Criar conta</h1>
+    <header>
+        <h1>Cabeleleila Leila</h1>
+    </header>
 
-        {% if erro %}
-            <p class="erro">{{ erro }}</p>
-        {% endif %}
+    <main>
+        <div class="caixa">
+            <h1>Criar conta</h1>
 
-        <form method="POST" action="/cadastro">
-            <label>Nome</label>
-            <input type="text" name="nome" required>
+            {% if erro %}
+                <p class="erro">{{ erro }}</p>
+            {% endif %}
 
-            <label>Telefone</label>
-            <input type="text" name="telefone" required>
+            <div class="formulario">
+                <form method="POST" action="/cadastro">
+                    <label>Nome</label>
+                    <input type="text" name="nome" required>
 
-            <label>Senha</label>
-            <input type="password" name="senha" required>
+                    <label>Telefone</label>
+                    <input type="text" name="telefone" required>
 
-            <button type="submit">Cadastrar</button>
-        </form>
+                    <label>Senha</label>
+                    <input type="password" name="senha" required>
 
-        <p>Já tem conta? <a href="/login">Entrar</a></p>
-    </div>
+                    <button type="submit">Cadastrar</button>
+                </form>
+            </div>
+
+            <p>Já tem conta? <a href="/login">Entrar</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Matheus Gonçalves de Souza - DSIN - Cabeleleila Leila</p>
+    </footer>
 </body>
 </html>

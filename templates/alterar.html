@@ -6,24 +6,36 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <div class="caixa">
-        <h1>Alterar agendamento</h1>
+    <header>
+        <h1>Cabeleleila Leila</h1>
+    </header>
 
-        {% if erro %}
-            <p class="erro">{{ erro }}</p>
-        {% else %}
-            <form method="POST">
-                <label>Nova data</label>
-                <input type="date" name="data" required>
+    <main>
+        <div class="caixa">
+            <h1>Alterar agendamento</h1>
 
-                <label>Novo horário</label>
-                <input type="time" name="horario" required>
+            {% if erro %}
+                <p class="erro">{{ erro }}</p>
+            {% else %}
+                <div class="formulario">
+                    <form method="POST">
+                        <label>Nova data</label>
+                        <input type="date" name="data" required>
 
-                <button type="submit">Salvar</button>
-            </form>
-        {% endif %}
+                        <label>Novo horário</label>
+                        <input type="time" name="horario" required>
 
-        <p><a href="/historico">Voltar</a></p>
-    </div>
+                        <button type="submit">Salvar</button>
+                    </form>
+                </div>
+            {% endif %}
+
+            <p><a href="/historico">Voltar</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Matheus Gonçalves de Souza - DSIN - Cabeleleila Leila</p>
+    </footer>
 </body>
 </html>
