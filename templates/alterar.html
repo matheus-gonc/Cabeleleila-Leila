@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Alterar - Cabeleleila Leila</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="caixa">
+        <h1>Alterar agendamento</h1>
+
+        {% if erro %}
+            <p class="erro">{{ erro }}</p>
+        {% else %}
+            <form method="POST">
+                <label>Nova data</label>
+                <input type="date" name="data" required>
+
+                <label>Novo horário</label>
+                <input type="time" name="horario" required>
+
+                <button type="submit">Salvar</button>
+            </form>
+        {% endif %}
+
+        <p><a href="/historico">Voltar</a></p>
+    </div>
+</body>
+</html>
