@@ -4,6 +4,10 @@
 
 body {
     background-color: rgb(248, 231, 251);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 h1 {
@@ -45,10 +49,60 @@ button {
     padding-bottom: 40px;
 }
 
+main {
+    flex: 1;
+    padding-bottom: 40px;
+}
+
 footer {
     text-align: center;
-    position: fixed;
-    bottom: 0;
     width: 100%;
     background-color: rgb(250, 219, 255);
+    padding: 10px 0;
+}
+
+.caixa-info {
+    width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgb(250, 219, 255);
+    border-radius: 20px;
+    font-style: italic;
+    text-align: center;
+}
+
+.caixa-info table {
+    margin: 0 auto;
+}
+
+.caixa-info th, .caixa-info td {
+    padding: 8px 20px;
+}
+
+.caixa-info p {
+    margin: 10px 0;
+}
+
+.botao {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: rgb(90, 60, 180);
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.botao-sair {
+    background-color: red;
+}
+
+.servicos {
+    text-align: left;
+    width: 60%;
+    margin: 0 auto;
+    line-height: 2;
+}
+
+.servicos input {
+    width: auto;
 }
