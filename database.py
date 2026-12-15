@@ -119,12 +119,3 @@ def buscar_agendamento(id):
     agendamento = cursor.fetchone()
     conexao.close()
     return agendamento
-
-
-def alterar_agendamento(id, data, horario):
-    conexao = sqlite3.connect("salao.db")
-    cursor = conexao.cursor()
-    cursor.execute("UPDATE agendamentos SET data = ?, horario = ? WHERE id = ?", (data, horario, id))
-    conexao.commit()
-    conexao.close()
-
