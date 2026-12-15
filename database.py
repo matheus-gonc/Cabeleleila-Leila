@@ -110,3 +110,12 @@ def buscar_servicos_do_agendamento(agendamento_id):
     servicos = cursor.fetchall()
     conexao.close()
     return servicos
+
+
+def buscar_agendamento(id):
+    conexao = sqlite3.connect("salao.db")
+    cursor = conexao.cursor()
+    cursor.execute("SELECT * FROM agendamentos WHERE id = ?", (id,))
+    agendamento = cursor.fetchone()
+    conexao.close()
+    return agendamento
