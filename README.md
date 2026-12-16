@@ -64,7 +64,7 @@ Use sempre `python -m pip` em vez de só `pip`. Assim o Flask é instalado no Py
 python app.py
 ```
 
-Abra no navegador: http://127.0.0.1:5000
+Abra no navegador: http://127.0.0.1:5000/login
 
 O banco de dados (`salao.db`) é criado sozinho na primeira vez que o sistema roda, já com os serviços cadastrados.
 
