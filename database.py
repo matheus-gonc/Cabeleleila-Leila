@@ -51,7 +51,6 @@ def criar_banco():
     cursor.execute("INSERT OR IGNORE INTO servicos (nome, preco, duracao) VALUES ('Coloração', 120.00, 90)")
     cursor.execute("INSERT OR IGNORE INTO servicos (nome, preco, duracao) VALUES ('Manicure', 30.00, 40)")
     cursor.execute("INSERT OR IGNORE INTO servicos (nome, preco, duracao) VALUES ('Pedicure', 35.00, 40)")
-    cursor.execute("INSERT OR IGNORE INTO clientes (id, nome, telefone, senha) VALUES (1, 'a', 'a', 'a')")
 
     conexao.commit()
     conexao.close()
