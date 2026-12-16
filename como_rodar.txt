@@ -1,0 +1,22 @@
+1. Instalar o Python
+Baixe e instale o Python em https://www.python.org/downloads/. Na instalação, marque a opção "Add Python to PATH".
+
+2. Baixar o projeto
+git clone https://github.com/matheus-gonc/Cabeleleila-Leila.git
+cd Cabeleleila-Leila
+
+3. Criar e ativar o ambiente virtual
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+Se o PowerShell bloquear a ativação, rode este comando uma vez e tente de novo:
+
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+Com o ambiente ativo, aparece (venv) no começo da linha do terminal.
+
+4. Instalar o Flask
+python -m pip install flask
+
+5. Rodar o sistema
+python app.py
