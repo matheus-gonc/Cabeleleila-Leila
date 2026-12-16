@@ -19,6 +19,7 @@ h1 {
     margin: 0 auto;
     background-color: rgb(250, 219, 255);
     border-radius: 8%;
+    padding: 20px;
 }
 .formulario{
     background-color: rgb(250, 219, 255);
