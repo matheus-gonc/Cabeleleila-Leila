@@ -72,6 +72,6 @@ O banco de dados (`salao.db`) é criado sozinho na primeira vez que o sistema ro
 
 1. Clique em **Cadastre-se** e crie uma conta com nome, telefone e senha.
 2. Entre com o nome e a senha.
-3. Na página inicial, veja os serviços e clique em **Novo agendamento**.
+3. Na página inicial, veja os serviços, clique em **Novo agendamento** e realize seu agendamento informando data, horário e serviços.
 4. Em **Meus agendamentos**, escolha um período e clique em **Filtrar**.
 5. Clique em **Ver detalhes** para ver os serviços e o total, e em **Alterar** para mudar a data ou o horário.
