@@ -33,7 +33,7 @@ git clone https://github.com/matheus-gonc/Cabeleleila-Leila.git
 cd Cabeleleila-Leila
 ```
 
-Ou baixe o ZIP pelo GitHub (botão **Code > Download ZIP**), extraia e abra a pasta no terminal.
+Ou baixe o ZIP pelo GitHub (botão **Code > Download ZIP**), extraia e abra a pasta no editor de código ou terminal.
 
 ### 3. Criar e ativar o ambiente virtual
 
