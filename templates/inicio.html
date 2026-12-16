@@ -6,28 +6,41 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <div class="caixa">
-        <h1>Olá, {{ nome }}!</h1>
+    <header>
+        <h1>Cabeleleila Leila</h1>
+    </header>
 
-        <h2>Nossos serviços</h2>
-        <table>
-            <tr>
-                <th>Serviço</th>
-                <th>Preço</th>
-                <th>Duração</th>
-            </tr>
-            {% for servico in servicos %}
-            <tr>
-                <td>{{ servico[1] }}</td>
-                <td>R$ {{ servico[2] }}</td>
-                <td>{{ servico[3] }} min</td>
-            </tr>
-            {% endfor %}
-        </table>
+    <main>
+        <div class="caixa-info">
+            <h1>Olá, {{ nome }}!</h1>
 
-        <p><a href="/agendar">Novo agendamento</a></p>
-        <p><a href="/historico">Meus agendamentos</a></p>
-        <p><a href="/logout">Sair</a></p>
-    </div>
+            <h2>Nossos serviços</h2>
+            <div class="tabela">
+                <table>
+                    <tr>
+                        <th>Serviço</th>
+                        <th>Preço</th>
+                        <th>Duração</th>
+                    </tr>
+                    {% for servico in servicos %}
+                    <tr>
+                        <td>{{ servico[1] }}</td>
+                        <td>R$ {{ servico[2] }}</td>
+                        <td>{{ servico[3] }} min</td>
+                    </tr>
+                    {% endfor %}
+                </table>
+            </div>
+            
+            <br>
+            <p><a class="botao" href="/agendar">Novo agendamento</a></p>
+            <p><a class="botao" href="/historico">Meus agendamentos</a></p>
+            <p><a class="botao botao-sair" href="/logout">Sair</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Matheus Gonçalves de Souza - DSIN - Cabeleleila Leila</p>
+    </footer>
 </body>
 </html>

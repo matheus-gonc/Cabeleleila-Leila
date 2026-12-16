@@ -6,30 +6,42 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <div class="caixa">
-        <h1>Detalhes do agendamento</h1>
+    <header>
+        <h1>Cabeleleila Leila</h1>
+    </header>
 
-        <p>Data: {{ agendamento[2] }}</p>
-        <p>Horário: {{ agendamento[3] }}</p>
-        <p>Status: {{ agendamento[4] }}</p>
+    <main>
+        <div class="caixa">
+            <h1>Detalhes do agendamento</h1>
 
-        <table>
-            <tr>
-                <th>Serviço</th>
-                <th>Preço</th>
-            </tr>
-            {% for servico in servicos %}
-            <tr>
-                <td>{{ servico[0] }}</td>
-                <td>R$ {{ servico[1] }}</td>
-            </tr>
-            {% endfor %}
-        </table>
+            <p>Data: {{ agendamento[2] }}</p>
+            <p>Horário: {{ agendamento[3] }}</p>
+            <p>Status: {{ agendamento[4] }}</p>
 
-        <p>Total: R$ {{ total }}</p>
+            <div class="tabela">
+                <table>
+                    <tr>
+                        <th>Serviço</th>
+                        <th>Preço</th>
+                    </tr>
+                    {% for servico in servicos %}
+                    <tr>
+                        <td>{{ servico[0] }}</td>
+                        <td>R$ {{ servico[1] }}</td>
+                    </tr>
+                    {% endfor %}
+                </table>
+            </div>
 
-        <p><a href="/alterar/{{ agendamento[0] }}">Alterar</a></p>
-        <p><a href="/historico">Voltar</a></p>
-    </div>
+            <p>Total: R$ {{ total }}</p>
+
+            <p><a class="botao" href="/alterar/{{ agendamento[0] }}">Alterar</a></p>
+            <p><a class="botao" href="/historico">Voltar</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Matheus Gonçalves de Souza - DSIN - Cabeleleila Leila</p>
+    </footer>
 </body>
 </html>

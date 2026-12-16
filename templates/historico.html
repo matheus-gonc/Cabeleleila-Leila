@@ -6,37 +6,51 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <div class="caixa">
-        <h1>Meus agendamentos</h1>
+    <header>
+        <h1>Cabeleleila Leila</h1>
+    </header>
 
-        <form method="GET" action="/historico">
-            <label>De</label>
-            <input type="date" name="inicio" required>
+    <main>
+        <div class="caixa">
+            <h1>Meus agendamentos</h1>
 
-            <label>Até</label>
-            <input type="date" name="fim" required>
+            <div class="formulario">
+                <form method="GET" action="/historico">
+                    <label>De</label><br>
+                    <input type="date" name="inicio" required><br><br>
 
-            <button type="submit">Filtrar</button>
-        </form>
+                    <label>Até</label><br>
+                    <input type="date" name="fim" required><br><br>
 
-        <table>
-            <tr>
-                <th>Data</th>
-                <th>Horário</th>
-                <th>Status</th>
-                <th></th>
-            </tr>
-            {% for agendamento in agendamentos %}
-            <tr>
-                <td>{{ agendamento[2] }}</td>
-                <td>{{ agendamento[3] }}</td>
-                <td>{{ agendamento[4] }}</td>
-                <td><a href="/detalhes/{{ agendamento[0] }}">Ver detalhes</a></td>
-            </tr>
-            {% endfor %}
-        </table>
+                    <button type="submit">Filtrar</button>
+                </form>
+            </div>
 
-        <p><a href="/">Voltar</a></p>
-    </div>
+            <div class="tabela">
+                <table>
+                    <tr>
+                        <th>Data</th>
+                        <th>Horário</th>
+                        <th>Status</th>
+                        <th></th>
+                    </tr>
+                    {% for agendamento in agendamentos %}
+                    <tr>
+                        <td>{{ agendamento[2] }}</td>
+                        <td>{{ agendamento[3] }}</td>
+                        <td>{{ agendamento[4] }}</td>
+                        <td><a href="/detalhes/{{ agendamento[0] }}">Ver detalhes</a></td>
+                    </tr>
+                    {% endfor %}
+                </table>
+            </div>
+
+            <p><a class="botao" href="/">Voltar</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Matheus Gonçalves de Souza - DSIN - Cabeleleila Leila</p>
+    </footer>
 </body>
 </html>

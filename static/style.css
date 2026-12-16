@@ -1,0 +1,130 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: rgb(248, 231, 251);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    text-align: center; 
+}
+
+.caixa {
+    width: 400px;
+    margin: 0 auto;
+    background-color: rgb(250, 219, 255);
+    border-radius: 8%;
+    padding: 20px;
+}
+.formulario{
+    background-color: rgb(250, 219, 255);
+    text-align: center;
+    padding: 20px;
+}
+
+input {
+    width: 80%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 30px;
+    background-color: rgb(90, 60, 180);
+    color: white;
+    border-radius: 5px;
+}
+
+
+.caixa p {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+main {
+    flex: 1;
+    padding-bottom: 40px;
+}
+
+footer {
+    text-align: center;
+    width: 100%;
+    background-color: rgb(250, 219, 255);
+    padding: 10px 0;
+}
+
+.caixa-info {
+    width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgb(250, 219, 255);
+    border-radius: 20px;
+    font-style: italic;
+    text-align: center;
+}
+
+.caixa-info table {
+    margin: 0 auto;
+}
+
+.caixa-info th, .caixa-info td {
+    padding: 8px 20px;
+}
+
+.caixa-info p {
+    margin: 10px 0;
+}
+
+.botao {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: rgb(90, 60, 180);
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.botao-sair {
+    background-color: red;
+}
+
+.servicos {
+    text-align: left;
+    width: 60%;
+    margin: 0 auto;
+    line-height: 2;
+}
+
+.servicos input {
+    width: auto;
+}
+
+.tabela {
+    padding: 10px 20px;
+}
+
+.tabela table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.tabela th {
+    background-color: rgb(90, 60, 180);
+    color: white;
+    padding: 8px;
+}
+
+.tabela td {
+    padding: 8px;
+    border-bottom: 1px solid #ccc;
+}
